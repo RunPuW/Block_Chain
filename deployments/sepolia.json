@@ -1,0 +1,28 @@
+{
+  "network": "sepolia",
+  "chainId": "11155111",
+  "deployer": "0x40cb4e991f32CDdC8D04589db06cCD0B5e6485d3",
+  "timestamp": "2025-11-26T07:26:26.497Z",
+  "contracts": {
+    "FundMe": {
+      "address": "0xEF6138a464FA4f8B22fEe9e6D7e4e2C8f223b7A6",
+      "constructorArgs": [
+        300
+      ]
+    },
+    "FundTokenERC20": {
+      "address": "0xEAF3DC40225185A84B394473E9117D5349C7da79",
+      "constructorArgs": [
+        "0xEF6138a464FA4f8B22fEe9e6D7e4e2C8f223b7A6"
+      ]
+    },
+    "AvatarNFT": {
+      "address": "0x805dcf7714251FfE4d4B400d5476CC215B1ed04A",
+      "constructorArgs": []
+    },
+    "Marketplace": {
+      "address": "0x6220bb96ae08F4Dd2D9274480929956b7fBAF9C2",
+      "constructorArgs": []
+    }
+  }
+}

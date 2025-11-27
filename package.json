@@ -1,0 +1,38 @@
+{
+  "name": "nft-marketplace-project",
+  "version": "1.0.0",
+  "description": "NFT Marketplace with Crowdfunding and Token Economy",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy:local": "hardhat run scripts/deploy-all.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy-all.js --network sepolia",
+    "node": "hardhat node",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev"
+  },
+  "keywords": [
+    "nft",
+    "marketplace",
+    "ethereum",
+    "hardhat",
+    "react"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.1.3",
+    "@nomiclabs/hardhat-etherscan": "^3.1.8",
+    "hardhat": "^2.27.0"
+  },
+  "dependencies": {
+    "@chainlink/contracts": "^0.8.0",
+    "@openzeppelin/contracts": "^4.9.6",
+    "dotenv": "^16.3.1"
+  },
+  "directories": {
+    "test": "test"
+  }
+}
